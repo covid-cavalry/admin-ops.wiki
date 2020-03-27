@@ -13,3 +13,8 @@ The goal of **Onboarding** is to get familiarize yourself with the structure and
 ## [Tools](https://github.com/covid-cavalry/admin-ops/wiki/Tools)
 
 The goal of Tools section is to get familiarize yourself with each of the toolsets we will be using throughout our network
+
+
+## [Web Content](https://github.com/covid-cavalry/admin-ops/wiki/Web-Content)
+
+The goal of **Web Content** section is explain the structure of content delivery we will use for our organization
