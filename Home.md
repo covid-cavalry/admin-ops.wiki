@@ -4,4 +4,4 @@ Welcome to the admin-ops wiki!
 
 [Culture](*)
 
-[Tools](*)
+[Tools](https://github.com/covid-cavalry/admin-ops/wiki/Tools)
