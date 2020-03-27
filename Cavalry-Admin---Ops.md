@@ -2,18 +2,6 @@
 
 Welcome to the Wiki for Cavalry Admin-Ops.
 
-
-Communication
-
-- Video
-- chat
-
-Tools
-
-- Hosting
-- Reporting
-- Dashboarding
-
 ## Onboarding and Process
 
 Onboarding and managing resources 
