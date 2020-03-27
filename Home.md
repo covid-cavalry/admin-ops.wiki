@@ -4,11 +4,11 @@ The intent of this wiki is to get volunteers familiar with our process, tools, a
 
 ## [Mission & Culture](https://github.com/covid-cavalry/admin-ops/wiki/Mission-&-Culture)
 
-Primarily the goal is to help unlock solutions to world problems through transparent and accurate data and reporting.
+Primarily the goal of **Mission & Culture** is to agree on a set of tenants our organization will follow.
 
 ## [Onboarding](https://github.com/covid-cavalry/admin-ops/wiki/Onboarding-and-Process)
 
-The goal of **onboarding** is to get familiarize yourself with the structure and systems that we will be using and teams we will break down into.
+The goal of **Onboarding** is to get familiarize yourself with the structure and systems that we will be using and teams we will break down into.
 
 ## [Tools](https://github.com/covid-cavalry/admin-ops/wiki/Tools)
 
