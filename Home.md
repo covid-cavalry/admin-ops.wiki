@@ -10,6 +10,6 @@ Primarily the goal is to help unlock solutions to world problems through transpa
 
 The goal of **onboarding** is to get familiarize yourself with the structure and systems that we will be using and teams we will break down into.
 
-[Tools](https://github.com/covid-cavalry/admin-ops/wiki/Tools)
+## [Tools](https://github.com/covid-cavalry/admin-ops/wiki/Tools)
 
 The goal of Tools section is to get familiarize yourself with each of the toolsets we will be using throughout our network
