@@ -1,9 +1,9 @@
-#Tools 
+# Tools 
 
-##Project Management
+## Project Management
 Jira
 
-##Communication
+## Communication
 
 - ZOOM : Video Chat
 - Slack : Text Communication
