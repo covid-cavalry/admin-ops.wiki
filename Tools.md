@@ -8,13 +8,18 @@ Jira
 - ZOOM : Video Chat
 - Slack : Text Communication
 
+## Code
 
-Github - Team
+- Github - Teams
+- JS, Python
 
-- Public Wiki
-- Data Collection
-- Code
+## Data
 
 - Hosting
-- Reporting
-- Dashboarding
+- Public Availability - Github
+
+## Hosting
+
+## Reporting
+
+## Dashboarding
